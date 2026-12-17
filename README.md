@@ -1,11 +1,15 @@
-**BARANGAY EMERGENCY INCIDENT REPORTING AND DISPATCH SYSTEM**
+## **BARANGAY EMERGENCY INCIDENT REPORTING AND DISPATCH SYSTEM**
 
 How to run the program
+
+<br>
 
 **REQUIREMENTS**
 
 - Python 3.8 or newer. No other packages are needed (standard library only).
 - No internet connection is needed.
+
+<br>
 
 **STEPS**
 
@@ -15,19 +19,17 @@ How to run the program
 
 **3.** Start the system:
 
-
 **Windows:**            py app.py
        
 **macOS / Linux:**     python3 app.py
-
 
 **4.** Open a browser and go to:  http://localhost:8000
 
 **5.** Use the "Acting as" box at the top right to choose who is logged in
 
-   (Admin, Dispatcher, Responder, or Resident). Dispatching and reports
-   
-   follow the business rules for that role.
+   (Admin, Dispatcher, Responder, or Resident). Dispatching and reports follow the business rules for that role.
+
+<br>
 
 **OTHER COMMANDS**
 
@@ -38,6 +40,7 @@ How to run the program
 - Run the 17 business-rule tests:      python3 tests.py
   
 - Console walkthrough of the system:   python3 demo.py
+<br>
 
 **FILES**
 
@@ -54,12 +57,13 @@ How to run the program
 - tests.py / demo.py test and demo scripts
   
 - build_db.sh        rebuilds barangay.db
+<br>
 
 **DATABASE ACCESS**
 
-Open barangay.db with DB Browser for SQLite (free, sqlitebrowser.org) to view
+Open barangay.db with DB Browser for SQLite (free, sqlitebrowser.org) to view and query every table directly.
 
-and query every table directly.
+<br>
 
 **TO STOP THE SERVER**
 
