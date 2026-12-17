@@ -15,10 +15,12 @@ How to run the program
 
 **3.** Start the system:
 
+
 **Windows:**            py app.py
        
 **macOS / Linux:**     python3 app.py
-      
+
+
 **4.** Open a browser and go to:  http://localhost:8000
 
 **5.** Use the "Acting as" box at the top right to choose who is logged in
