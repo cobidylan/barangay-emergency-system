@@ -1,0 +1,18 @@
+HOSTING THE BARANGAY EMERGENCY SYSTEM ONLINE (extra points)
+
+The app is pure Python 3 with no dependencies, so any Python host works.
+The files Procfile, requirements.txt, and render.yaml are already included.
+
+OPTION A - Render (free web service, recommended)
+1. Put the database folder in a GitHub repository.
+2. On render.com, sign in, choose New > Web Service, and connect the repository.
+3. Runtime: Python. Start command: python3 app.py (already in render.yaml).
+4. Click Deploy. Render gives a public link such as https://barangay-emergency-system.onrender.com
+Note: free hosts may sleep when idle (first load takes about a minute) and
+may reset changes on restart. Use "Reset to demo data" before the demo.
+
+OPTION B - PythonAnywhere (free account)
+1. Upload the folder, create a Web app with the manual Python 3 configuration.
+2. Point the WSGI or start setup at app.py. Ask the class instructor if this is needed.
+
+Either way, the local version (python3 app.py) stays the backup for the in-class demo.

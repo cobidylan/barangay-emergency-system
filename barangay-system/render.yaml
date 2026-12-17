@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: barangay-emergency-system
+    runtime: python
+    plan: free
+    buildCommand: "echo no dependencies"
+    startCommand: python3 app.py
+    envVars:
+      - key: PORT
+        value: 10000
