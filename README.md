@@ -9,19 +9,19 @@ How to run the program
 
 **STEPS**
 
-**1. **Extract the folder "database" (keep all files together).
+**1.** Extract the folder "database" (keep all files together).
 
-**2. **Open a terminal inside the "database" folder.
+**2.** Open a terminal inside the "database" folder.
 
-**3. **Start the system:
+**3.** Start the system:
 
-       **Windows:**            py app.py
+**Windows:**            py app.py
        
-      ** macOS / Linux:**      python3 app.py
+**macOS / Linux:**     python3 app.py
       
-**4. **Open a browser and go to:  http://localhost:8000
+**4.** Open a browser and go to:  http://localhost:8000
 
-**5. **Use the "Acting as" box at the top right to choose who is logged in
+**5.** Use the "Acting as" box at the top right to choose who is logged in
 
    (Admin, Dispatcher, Responder, or Resident). Dispatching and reports
    
